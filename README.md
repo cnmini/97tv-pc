@@ -1,5 +1,7 @@
 # 97影视 · 桌面客户端
 
+<img width="1306" height="833" alt="image" src="https://github.com/user-attachments/assets/181f38e2-c5cd-43f7-af8b-0d0ba5d80f18" />
+
 > 把想看的，都装进一个窗口。
 
 电影、剧集、综艺、动漫、短剧，加上电视直播、娱乐频道与私密频道。不用装一堆软件，不用记一堆地址，打开就能看。
